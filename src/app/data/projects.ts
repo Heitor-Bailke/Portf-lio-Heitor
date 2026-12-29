@@ -71,10 +71,60 @@ const PROJECTS: ProjectCase[] = [
     github: "https://github.com/Heitor-Bailke/projeto-controle-financeiro",
   },
   {
+    slug: "sone-3d",
+    kind: "FULL STACK",
+    image: "assets/projects/sone-3d.jpg",
+    frontend:
+      "Next.js, React e Tailwind CSS formam o catálogo com busca e categorias, a página de produto com seleção de cores, o carrinho e o painel do dono da loja.",
+    backend:
+      "Rotas de API do Next.js validam as entradas com Zod, conferem preço e estoque antes do pedido e protegem o painel com login em duas etapas.",
+    database:
+      "PostgreSQL no Supabase, acessado somente pelo servidor, com RLS ativo em todas as tabelas e histórico de alterações de preço, promoção e estoque.",
+    title: "SONÊ 3D",
+    label: "02 / LOJA VIRTUAL",
+    status: "Demonstração disponível",
+    summary:
+      "Catálogo digital de impressoras 3D e filamentos, com carrinho que fecha o pedido pelo WhatsApp e painel administrativo.",
+    problem:
+      "Apresentar produtos com várias cores, preços e estoques e receber pedidos organizados no WhatsApp, com autonomia para o dono atualizar a loja.",
+    solution:
+      "Uma aplicação Next.js que reúne loja e painel. O cliente monta o carrinho, o servidor confere os itens e gera a mensagem do pedido pronta para envio no WhatsApp.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "PostgreSQL",
+    ],
+    features: [
+      "Catálogo com busca, categorias e variações de cor com foto e estoque próprios.",
+      "Carrinho com entrega ou retirada e pedido finalizado pelo WhatsApp.",
+      "Painel para produtos, fotos, categorias, promoções e dados da loja.",
+      "Histórico de alterações de preço, promoção e estoque.",
+    ],
+    decisions: [
+      "Acesso ao banco somente pelo servidor, com RLS e sem permissões para acesso público direto.",
+      "Painel protegido por senha e código de aplicativo autenticador (TOTP), com limite de tentativas de login.",
+      "Fotos verificadas pelo conteúdo, convertidas para WebP e guardadas em armazenamento privado.",
+      "Testes automatizados de segurança e do fluxo de compra, executados em ambiente local.",
+    ],
+    challenges: [
+      "Avisar o cliente quando preço ou estoque mudam entre a escolha do produto e o pedido.",
+      "Controlar o estoque por cor sem complicar o cadastro para o dono da loja.",
+      "Manter dados internos do painel fora das páginas públicas.",
+    ],
+    next: [
+      "Ativar a recuperação de senha por e-mail.",
+      "Evoluir o catálogo com o uso no dia a dia da loja.",
+    ],
+    demo: "https://sone3d.netlify.app",
+  },
+  {
     slug: "api-de-usuarios",
     kind: "BACK-END",
     title: "API de Usuários",
-    label: "02 / BACK-END JAVA",
+    label: "03 / BACK-END JAVA",
     status: "Em desenvolvimento",
     summary:
       "Projeto Java e Spring Boot voltado ao gerenciamento de usuários e à prática de organização de uma API.",
@@ -107,7 +157,7 @@ const PROJECTS: ProjectCase[] = [
     slug: "e-commerce",
     kind: "FULL STACK",
     title: "E-commerce",
-    label: "03 / PRÓXIMO PROJETO",
+    label: "04 / PRÓXIMO PROJETO",
     status: "Planejado",
     summary:
       "Um próximo passo para explorar catálogo, pedidos e regras de negócio em uma aplicação de comércio eletrônico.",

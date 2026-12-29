@@ -25,6 +25,7 @@ Meu foco está em **Java e Spring Boot** para Back-end e **Angular e React** par
 | Projeto                                                                       | Proposta                                                            | Tecnologias                                        |
 | ----------------------------------------------------------------------------- | ------------------------------------------------------------------- | -------------------------------------------------- |
 | [HB Finance](https://github.com/Heitor-Bailke/projeto-controle-financeiro)    | Controle financeiro com dashboard, receitas, despesas e categorias. | Angular, TypeScript, Node.js, Express e PostgreSQL |
+| [SONÊ 3D](https://sone3d.netlify.app)                                         | Catálogo de impressão 3D com pedido pelo WhatsApp e painel.         | Next.js, React, TypeScript, Tailwind CSS e Supabase |
 | [API de Usuários](https://github.com/Heitor-Bailke/usuario)                   | Projeto Back-end em desenvolvimento para gerenciamento de usuários. | Java, Spring Boot e Gradle                         |
 | [André Fisioterapeuta](https://github.com/Heitor-Bailke/Andre_Fisioterapeuta) | Apresentação de serviços de fisioterapia e contato profissional.    | Angular, TypeScript, HTML e CSS                    |
 | [Clínica Animale](https://github.com/Heitor-Bailke/ClinicaVeterinariaAnimale) | Interface para apresentação de uma clínica veterinária.             | React, TypeScript e Tailwind CSS                   |
