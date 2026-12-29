@@ -152,7 +152,7 @@ main { padding-top: 4.75rem; }
 .hero-stack b { color: var(--accent-text); font-weight: 400; }
 .hero-actions { gap: 0.65rem; }
 .hero-socials { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem; margin-top: 1.4rem; color: var(--text-secondary); font-size: 0.875rem; }
-.hero-socials a { min-height: 2.5rem; }
+.hero-socials > * { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2.5rem; }
 .hero-socials a > span { color: var(--accent-text); }
 .hero-socials a:hover { color: var(--accent-text); }
 .hero-location { margin: 0; color: var(--muted); font-size: 0.8125rem; }
