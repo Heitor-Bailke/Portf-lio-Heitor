@@ -128,7 +128,7 @@ strong {
 }
 .eyebrow {
   color: #7fb8df;
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: 2px;
   font-weight: 600;
   margin-bottom: 22px;
@@ -167,9 +167,9 @@ strong {
   margin-bottom: 48px;
 }
 .section-heading > p {
-  font-size: 13px;
-  line-height: 1.9;
-  max-width: 370px;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 420px;
 }
 .actions {
   display: flex;
@@ -187,7 +187,7 @@ strong {
   color: #fff;
   border: 1px solid #6ab6ff55;
   border-radius: 8px;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
   line-height: 1.5;
   min-height: 46px;
@@ -212,7 +212,7 @@ strong {
 .button.small {
   min-height: 40px;
   padding: 9px 15px;
-  font-size: 11px;
+  font-size: 13px;
 }
 .button:disabled {
   opacity: 0.55;
@@ -224,7 +224,7 @@ strong {
   align-items: center;
   gap: 10px;
   color: #b3d6f9;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
   padding: 12px 0;
 }
@@ -241,7 +241,7 @@ strong {
   border: 1px solid #91b8eb20;
   border-radius: 5px;
   padding: 5px 9px;
-  font-size: 10px;
+  font-size: 13px;
   line-height: 1.5;
   color: #a9bdd7;
 }
@@ -263,7 +263,7 @@ strong {
   padding: 8px 12px;
   border-radius: 30px;
   color: #a3c5e6;
-  font-size: 9px;
+  font-size: 13px;
   font-weight: 500;
   letter-spacing: 1.1px;
 }
@@ -320,7 +320,7 @@ app-profile-card {
     margin-bottom: 32px;
   }
   .eyebrow {
-    font-size: 9px;
+    font-size: 13px;
     letter-spacing: 1.5px;
   }
   .lead {
@@ -330,7 +330,7 @@ app-profile-card {
     padding: 13px 18px;
   }
   .availability {
-    font-size: 8px;
+    font-size: 13px;
     letter-spacing: 0.6px;
   }
 }

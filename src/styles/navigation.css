@@ -52,7 +52,7 @@
   position: relative;
   padding: 32px 0;
   color: #96a8c1;
-  font-size: 11px;
+  font-size: 13px;
   transition: color 0.4s;
 }
 .desktop-nav > a:hover,
@@ -148,7 +148,7 @@
   color: var(--accent);
 }
 .footer-inner p {
-  font-size: 11px;
+  font-size: 13px;
   margin-top: 6px;
 }
 .footer-links {
@@ -176,7 +176,7 @@
   padding-block: 25px;
   margin-top: 28px;
   border-top: 1px solid #8bb2e011;
-  font-size: 9px;
+  font-size: 13px;
   color: #8294ad;
 }
 .footer-code {
@@ -224,7 +224,7 @@
     font-size: 21px;
   }
   .footer-inner p {
-    font-size: 10px;
+    font-size: 13px;
     max-width: 200px;
   }
   .footer-bottom {
